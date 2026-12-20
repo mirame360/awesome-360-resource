@@ -90,6 +90,7 @@ Open-source viewers you can self-host or build on.
 - [Matterport](https://matterport.com/) — 3D capture platform widely used for real-estate digital twins.
 - [Lapentor](https://lapentor.com/) — Cloud virtual tour builder with self-hosting export.
 - [Mirame360 Tours](https://mirame360.com/) — Multi-scene tours from uploaded panoramas with shareable embed links.
+- [Robust Virtual Tour Builder](https://github.com/tobleron/robust-virtual-tour-builder) — Local-first tour builder that turns Insta360 and 360 panoramas into interactive tours with hotspots, floor plans and a self-contained HTML export.
 
 ## WebXR & Immersive Web
 
